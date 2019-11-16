@@ -21,4 +21,4 @@
 
 [iStudy Clloud](http://study-ai.co.jp/jdla/)
 
-[![３ヶ月で現場で潰しが効くディープラーニング講座](http://ai999.careers/bnr_jdla.png)](http://study-ai.co.jp/jdla/)
+[![３ヶ月で現場で潰しが効くディープラーニング講座](http://ai999.careers/bnr_jdla.png)](http://study-ai.com/jdla/)
