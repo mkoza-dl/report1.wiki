@@ -19,4 +19,6 @@
 # 機械学習（講義動画 と 実装 演習）
 # 深層学習：前編１（講義 動画 と 実装
 
-[iStudy Clloud](http://study-ai.co.jp/jdla/)http://ai999.careers/bnr_jdla.png
+[iStudy Clloud](http://study-ai.co.jp/jdla/)
+
+![３ヶ月で現場で潰しが効くディープラーニング講座](http://ai999.careers/bnr_jdla.png)
